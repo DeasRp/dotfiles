@@ -1,0 +1,30 @@
+[config]
+contrast = 0.0
+theme = "dark" 
+
+[templates.rofi]
+input_path  = '~/.config/matugen/templates/rofi-colors.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar-colors.css'
+output_path = '~/.config/waybar/colors.css'
+
+[templates.kitty]
+input_path  = '~/.config/matugen/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/colors.conf'
+
+[templates.btop]
+input_path = '~/.config/matugen/templates/btop.theme'
+output_path = '~/.config/btop/themes/matugen.theme'
+post_hook = 'pkill -USR1 btop'
+
+[templates.dunst]
+input_path = '~/.config/matugen/templates/dunst.conf'
+output_path = '~/.config/dunst/dunstrc'
+# post_hook = 'sleep 0.8; pkill dunst; sleep 1; dunst'
+
+[templates.swaync]
+input_path = "~/.config/matugen/templates/swaync-color.css"
+output_path = "~/.config/swaync/colors.css"
+post_hook = "pkill -USR2 swaync"
