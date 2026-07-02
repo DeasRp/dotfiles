@@ -1,0 +1,21 @@
+@define-color cc-bg #101418;
+@define-color noti-border-color #8d9199;
+@define-color noti-bg #191c20;
+@define-color noti-bg-darker #1d2024;
+@define-color noti-bg-hover #272a2f;
+@define-color noti-bg-focus #32353a;
+
+@define-color noti-close-bg #ffb4ab;
+@define-color noti-close-bg-hover #93000a;
+
+@define-color text-color #e1e2e8;
+@define-color text-color-disabled #c3c7cf;
+
+@define-color bg-selected #9fcafc;
+@define-color border-green #8d9199;
+
+@define-color red-base #ffb4ab;
+@define-color red-hover #93000a;
+
+@define-color green-base #d6bee5;
+@define-color blue-base #9fcafc;
